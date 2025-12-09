@@ -33,7 +33,7 @@ A clean and simple base project for building RESTful APIs with Flask.
 1. **Clone the repository:**
    ```bash
    git clone <repository-url>
-   cd testing
+   cd <project-directory>
    ```
 
 2. **Create a virtual environment:**

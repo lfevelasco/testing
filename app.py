@@ -40,6 +40,14 @@ def register_routes(app):
             'status': 'healthy',
             'service': 'Flask API'
         })
+
+    @app.route('/health-v2')
+    def health_check_v2():
+        """Health check endpoint."""
+        return jsonify({
+            'status': 'healthy-v2',
+            'service': 'Flask API'
+        })
     
     @app.route('/api/v1/hello')
     def hello():
